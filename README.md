@@ -1,4 +1,4 @@
-# git-flow-skills
+# gitflow-skill
 
 A Claude Code skill that gives you short trigger phrases for your entire daily git flow workflow — no more typing long git commands.
 
@@ -42,10 +42,10 @@ apt-get install git-flow
 
 ```bash
 # Clone this repo
-git clone https://github.com/sinkerdphoutthavong/git-flow-skills.git
+git clone git@github.com:sindevx/gitflow-skill-.git
 
 # Copy skill to Claude Code global skills directory
-cp -r git-flow-skills/skills/git-daily ~/.claude/skills/git-daily
+cp -r gitflow-skill/skills/git-daily ~/.claude/skills/git-daily
 ```
 
 Restart Claude Code. The skill is now available in every project.
